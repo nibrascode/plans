@@ -1,5 +1,7 @@
 # Cədvəl – Gününə nəzarət et
 
+Website: https://nibrascode.com/apps/nibras-plans
+
 **Nibras Code** | Premium əsaslı sadə planlama tətbiqi
 
 ## Xüsusiyyətlər
